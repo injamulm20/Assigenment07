@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1001,
+    "title": "Login not working",
+    "description": "Customer is unable to log in even after entering the correct username and password. The issue persists across multiple browsers and devices, suggesting a possible backend authentication problem.",
+    "customer": "Rahul Sharma",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-20"
+  },
+  {
+    "id": 1002,
+    "title": "Payment failure on checkout",
+    "description": "Customer reports that every time they try to complete a purchase, the payment process fails with error code 402. This issue occurs for multiple customers and may be related to the payment gateway configuration.",
+    "customer": "Priya Verma",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-10-19"
+  },
+  {
+    "id": 1003,
+    "title": "Slow website loading",
+    "description": "Several customers have complained that product and category pages take a long time to load, especially during peak traffic hours. This may be related to unoptimized images or database response delays.",
+    "customer": "Amit Das",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-10-18"
+  },
+  {
+    "id": 1004,
+    "title": "Email not received",
+    "description": "Order confirmation and password reset emails are not being delivered to customer inboxes. Some users report finding them in spam folders, indicating a possible issue with the email SMTP or SPF setup.",
+    "customer": "Sneha Roy",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-10-17"
+  },
+  {
+    "id": 1005,
+    "title": "Unable to reset password",
+    "description": "When attempting to reset their password, customers receive an expired or broken reset link. This issue is preventing many users from recovering their accounts and needs urgent attention.",
+    "customer": "Ankit Singh",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-21"
+  },
+  {
+    "id": 1006,
+    "title": "App crashes on launch",
+    "description": "The mobile application crashes immediately after opening on certain Android devices. Crash logs suggest an issue with API initialization or outdated dependencies in the latest release.",
+    "customer": "Pooja Nair",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-10-22"
+  },
+  {
+    "id": 1007,
+    "title": "Invoice download not available",
+    "description": "Users are unable to download their order invoices in PDF format. The download button shows no response, and the issue seems to occur after the latest frontend deployment.",
+    "customer": "Vikram Mehta",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-10-16"
+  },
+  {
+    "id": 1008,
+    "title": "Incorrect pricing on product page",
+    "description": "Customers have reported that the price displayed on the product page differs from the final checkout amount. This mismatch is likely due to a frontend cache or discount calculation bug.",
+    "customer": "Kiran Patel",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-10-23"
+  },
+  {
+    "id": 1009,
+    "title": "Feature request: dark mode",
+    "description": "Multiple users have requested a dark mode option for the website and mobile app to improve usability during night-time browsing and reduce eye strain.",
+    "customer": "Neha Gupta",
+    "priority": "Low",
+    "status": "Pending Review",
+    "createdAt": "2025-10-19"
+  },
+  {
+    "id": 1010,
+    "title": "Search not returning results",
+    "description": "The search bar fails to return results even for products that exist in the database. This issue may be related to indexing errors or a broken search query on the backend.",
+    "customer": "Sourav Ghosh",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-10-24"
+  },
+  {
+    "id": 1011,
+    "title": "Images not loading in gallery",
+    "description": "Product images in the gallery section fail to load on slower networks. Lazy-loading or CDN configuration may need optimization to improve performance.",
+    "customer": "Rina Dey",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-10-22"
+  },
+  {
+    "id": 1012,
+    "title": "Account suspended wrongly",
+    "description": "A few customers have reported their accounts being suspended without any prior notice or reason. Investigation suggests a false positive from the fraud detection system.",
+    "customer": "Arjun Saha",
+    "priority": "Critical",
+    "status": "Resolved",
+    "createdAt": "2025-10-25"
+  }
+]
